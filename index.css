@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #348f50,#56b4d3);
+    overflow:hidden;
+}
+.contactform{
+    background-color:rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+.contactform h2{
+    text-align: center;
+    color:  #333;
+}
+.urukundu{
+    margin-bottom: 20px;
+}
+label{
+    display: block;
+    margin-bottom: 8px;
+}
+input{
+    width: 100%;
+    border: 1px solid#ccc;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+button{
+    background-color:darkorchid;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-left: 44px;
+}
+button:hover{
+    background-color: #348f50;
+    transition-duration: 200ms;
+}
